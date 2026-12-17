@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink - Find Donors</title>
+  <link rel="stylesheet" href="css/search-donors.css">
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="main-header">
+      <div class="container header-flex">
+        <div class="logo">
+          <span class="heart-icon">❤️</span> LifeLink
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="donor-register.html" class="nav-link">Register as Donor</a>
+          <a href="search-donors.html" class="nav-link active">Find Donors</a>
+          <a href="blood-request.html" class="nav-link">Request Blood</a>
+          <a href="compatibility.html" class="nav-link">Compatibility</a>
+          <a href="my-profile.html" class="nav-link">My Profile</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="form-container">
+        <h2>🔍 Search Blood Donors</h2>
+        <p>Find blood donors near you in Pakistan</p>
+        <form id="searchDonorForm" onsubmit="return false;">
+          <div class="form-group">
+            <label>Blood Group</label>
+            <select id="searchBloodGroup">
+              <option value="">All Groups</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>O+</option>
+              <option>O-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Location (City/Area)</label>
+            <input type="text" id="searchLocation" placeholder="e.g., Karachi, Lahore, Islamabad">
+          </div>
+          <button type="submit" class="btn btn-primary">Search Donors</button>
+        </form>
+        <div class="form-group" style="margin-bottom: 1rem; margin-top: 1.5rem;">
+          <label style="display: flex; align-items: center; gap: 8px; font-weight: 500;">
+            <input type="checkbox" id="onlyEligible" checked style="width: auto;">
+            Show only eligible donors
+          </label>
+        </div>
+        <div id="donorSearchResults" class="donor-list">
+          <p>Loading donors...</p>
+        </div>
+      </div>
+    </main>
+    <footer class="main-footer">
+      <div class="container">
+        <p>© 2025 LifeLink — Connecting Donors & Patients | Data Privacy & Security: Information shared only for verified medical needs.</p>
+        <p>📍 Emergency support: 24/7 helpline | Donate blood, save lives</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/search-donors.js"></script>
+</body>
+</html>

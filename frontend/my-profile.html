@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink - My Profile</title>
+  <link rel="stylesheet" href="css/my-profile.css">
+
+</head>
+<body>
+  <div class="app-wrapper">
+    <header class="main-header">
+      <div class="container header-flex">
+        <div class="logo">
+          <span class="heart-icon">❤️</span> LifeLink
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="donor-register.html" class="nav-link">Register as Donor</a>
+          <a href="search-donors.html" class="nav-link">Find Donors</a>
+          <a href="blood-request.html" class="nav-link">Request Blood</a>
+          <a href="compatibility.html" class="nav-link">Compatibility</a>
+          <a href="my-profile.html" class="nav-link active">My Profile</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="form-container">
+        <h2>👤 My Donor Profile</h2>
+        <p>View and edit your donor information</p>
+        
+        <div class="login-section" id="loginSection">
+          <h3>🔐 Access Your Profile</h3>
+          <div class="form-group">
+            <label>Enter your Donor ID</label>
+            <input type="text" id="donorIdentifier" placeholder="e.g., D202412011234">
+            <small style="display: block; margin-top: 5px; color: #666;">
+              ℹ️ Your Donor ID was provided after registration. Keep it safe!
+            </small>
+          </div>
+          <button id="loginBtn" class="btn btn-primary">Access My Profile</button>
+          <p style="margin-top: 1rem; font-size: 0.9rem; color: #666;">
+            💡 <strong>Don't have a Donor ID?</strong> 
+            <a href="donor-register.html" style="color: #e63946;">Register as a donor first</a>
+          </p>
+        </div>
+        
+        <div id="profileSection" style="display: none;">
+          <div id="donorInfo"></div>
+          <div class="donation-history-section" style="background: #f9f9f9; padding: 1.2rem; border-radius: 16px; margin-bottom: 1.5rem;">
+            <h3 style="margin-bottom: 1rem; color: #c72a2a;">🩸 Donation History</h3>
+            <div id="donationHistoryInfo"></div>
+            <button id="recordDonationBtn" class="btn btn-primary" style="margin-top: 1rem;">Record New Donation</button>
+          </div>
+          <div class="my-pledges-section" style="background: #f9f9f9; padding: 1.2rem; border-radius: 16px; margin-bottom: 1.5rem;">
+            <h3 style="margin-bottom: 1rem; color: #c72a2a;">🤝 My Pledges</h3>
+            <div id="myPledgesList"></div>
+          </div>
+          <form id="editDonorForm" onsubmit="return false;">
+            <div class="form-group">
+              <label>Full Name *</label>
+              <input type="text" id="editFullName" required>
+            </div>
+            <div class="form-group">
+              <label>Blood Group *</label>
+              <select id="editBloodGroup" required>
+                <option>A+</option><option>A-</option><option>B+</option><option>B-</option>
+                <option>O+</option><option>O-</option><option>AB+</option><option>AB-</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Address (City/Area) *</label>
+              <input type="text" id="editAddress" placeholder="e.g., Gulshan, Karachi" required>
+            </div>
+            <div class="form-group">
+              <label>Contact Number *</label>
+              <input type="tel" id="editContact" placeholder="e.g., +92 321 1234567" required>
+            </div>
+            <div class="form-group">
+              <label>Availability Status</label>
+              <select id="editAvailability">
+                <option value="true">✅ Available - I can donate blood</option>
+                <option value="false">❌ Not Available - I cannot donate right now</option>
+              </select>
+              <small style="display: block; margin-top: 5px; color: #666;">
+                When "Not Available", you won't appear in search results
+              </small>
+            </div>
+            <button type="submit" class="btn btn-primary">💾 Save Changes</button>
+            <button type="button" id="cancelEditBtn" class="btn btn-outline">Cancel</button>
+          </form>
+        </div>
+      </div>
+    </main>
+    <footer class="main-footer">
+      <div class="container">
+        <p>© 2025 LifeLink — Connecting Donors & Patients | Data Privacy & Security: Information shared only for verified medical needs.</p>
+        <p>📍 Emergency support: 24/7 helpline | Donate blood, save lives</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/my-profile.js"></script>
+</body>
+</html>

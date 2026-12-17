@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LifeLink - Donor Registration</title>
+  <link rel="stylesheet" href="css/donor-register.css">
+</head>
+
+<body>
+  <div class="app-wrapper">
+    <header class="main-header">
+      <div class="container header-flex">
+        <div class="logo">
+          <span class="heart-icon">❤️</span> LifeLink
+        </div>
+        <nav class="nav-links">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="donor-register.html" class="nav-link active">Register as Donor</a>
+          <a href="search-donors.html" class="nav-link">Find Donors</a>
+          <a href="blood-request.html" class="nav-link">Request Blood</a>
+          <a href="compatibility.html" class="nav-link">Compatibility</a>
+          <a href="my-profile.html" class="nav-link">My Profile</a>
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="form-container">
+        <h2>📝 Become a Donor</h2>
+        <p>Join our real-time database. Your details are secure & shared only for verified medical needs.</p>
+        <div id="donorRegisterForm">
+          <div class="form-group">
+            <label>Full Name *</label>
+            <input type="text" id="fullName" required>
+          </div>
+          <div class="form-group">
+            <label>Blood Group *</label>
+            <select id="bloodGroup" required>
+              <option value="">Select</option>
+              <option>A+</option>
+              <option>A-</option>
+              <option>B+</option>
+              <option>B-</option>
+              <option>O+</option>
+              <option>O-</option>
+              <option>AB+</option>
+              <option>AB-</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Address (City/Area) *</label>
+            <input type="text" id="address" placeholder="e.g., Sangota, Swat" required>
+          </div>
+          <div class="form-group">
+            <label>Contact Number *</label>
+            <input type="tel" id="contact" required>
+          </div>
+          <div class="form-group">
+            <label>Availability Status</label>
+            <select id="availability">
+              <option value="true">Available</option>
+              <option value="false">Not Available - you won't appear in search results</option>
+            </select>
+          </div>
+          <button type="button" id="registerSubmitBtn" class="btn btn-primary" style="width:100%">Register as Donor</button>
+        </div>
+      </div>
+    </main>
+    <footer class="main-footer">
+      <div class="container">
+        <p>© 2025 LifeLink — Connecting Donors & Patients | Data Privacy & Security: Information shared only for verified medical needs.</p>
+        <p>📍 Emergency support: 24/7 helpline (demo) | Donate blood, save lives</p>
+      </div>
+    </footer>
+  </div>
+  <script src="js/common.js"></script>
+  <script src="js/donor-register.js"></script>
+</body>
+
+</html>

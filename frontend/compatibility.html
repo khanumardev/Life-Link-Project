@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LifeLink | Blood Compatibility Matrix</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/compatibility.css">
+</head>
+
+<body>
+    <div class="app-wrapper">
+
+        <header class="main-header">
+            <div class="container header-flex">
+                <div class="logo">
+                    <span class="heart-icon">❤️</span> LifeLink
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link">Home</a>
+                    <a href="donor-register.html" class="nav-link">Register as Donor</a>
+                    <a href="search-donors.html" class="nav-link">Find Donors</a>
+                    <a href="blood-request.html" class="nav-link">Request Blood</a>
+                    <a href="compatibility.html" class="nav-link active">Compatibility</a>
+                    <a href="my-profile.html" class="nav-link">My Profile</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+            <div class="container compatibility-wrapper">
+                <div class="form-container selector-container">
+                    <h2>🩸 Blood Compatibility Matrix</h2>
+                    <p>Select your blood group to view compatible donors and recipients based on medical standards.</p>
+
+                    <div class="form-group select-group">
+                        <label for="matrixBloodGroup">Select Blood Group:</label>
+                        <select id="matrixBloodGroup" class="blood-select">
+                            <option value="O-">O Negative (O-)</option>
+                            <option value="O+">O Positive (O+)</option>
+                            <option value="A-">A Negative (A-)</option>
+                            <option value="A+" selected>A Positive (A+)</option>
+                            <option value="B-">B Negative (B-)</option>
+                            <option value="B+">B Positive (B+)</option>
+                            <option value="AB-">AB Negative (AB-)</option>
+                            <option value="AB+">AB Positive (AB+)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="sections-container">
+                    <!-- Section 1: Who can I donate to? -->
+                    <section class="compatibility-card">
+                        <div class="card-header">
+                            <span class="header-icon">🎁</span>
+                            <div>
+                                <h3>Who can I donate to?</h3>
+                                <p class="section-subtitle">Blood groups that can receive blood from <strong
+                                        id="donateSelectedType">A+</strong></p>
+                            </div>
+                        </div>
+                        <div id="donatesToGrid" class="matrix-grid">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </section>
+
+                    <!-- Section 2: Who can donate to me? -->
+                    <section class="compatibility-card">
+                        <div class="card-header">
+                            <span class="header-icon">🩸</span>
+                            <div>
+                                <h3>Who can donate to me?</h3>
+                                <p class="section-subtitle">Blood groups that can donate blood to <strong
+                                        id="receiveSelectedType">A+</strong></p>
+                            </div>
+                        </div>
+                        <div id="receivesFromGrid" class="matrix-grid">
+                            <!-- Rendered by JS -->
+                        </div>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>© 2025 LifeLink — Connecting Donors & Patients | Data Privacy & Security: Information shared only for
+                    verified medical needs.</p>
+                <p>📍 Emergency support: 24/7 helpline (demo) | Donate blood, save lives</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/common.js"></script>
+    <script src="js/compatibility.js"></script>
+</body>
+
+</html>

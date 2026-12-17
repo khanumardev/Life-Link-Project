@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>LifeLink | Blood Donation Network</title>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/index.css">
+ 
+
+</head>
+
+<body>
+    <div class="app-wrapper">
+
+        <header class="main-header">
+            <div class="container header-flex">
+                <div class="logo">
+                    <span class="heart-icon">❤️</span> LifeLink
+                </div>
+                <nav class="nav-links">
+                    <a href="index.html" class="nav-link active">Home</a>
+                    <a href="donor-register.html" class="nav-link">Register as Donor</a>
+                    <a href="search-donors.html" class="nav-link">Find Donors</a>
+                    <a href="blood-request.html" class="nav-link">Request Blood</a>
+                    <a href="compatibility.html" class="nav-link">Compatibility</a>
+                    <a href="my-profile.html" class="nav-link">My Profile</a>
+                </nav>
+            </div>
+        </header>
+
+        <main>
+
+            <section class="hero">
+                <div class="container hero-content">
+                    <h1>Bridge between <span class="highlight">donors</span> & those in need</h1>
+                    <p>Real-time donor network · Emergency matching · Save lives today</p>
+                    <div class="hero-buttons">
+                        <a href="donor-register.html" class="btn btn-primary">Become a Donor</a>
+                        <a href="search-donors.html" class="btn btn-outline">Find Blood Nearby</a>
+                    </div>
+                    <div class="emergency-quick">
+                        <button id="emergencyAlertBtn" class="emergency-call-btn">🚨 EMERGENCY : Quick Contact Support
+                            🚨</button>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="stats-section">
+                <div class="container stats-grid">
+                    <div class="stat-card">
+                        <div class="stat-number">24/7</div>
+                        <p>Emergency Response</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">8+</div>
+                        <p>Blood Groups Covered</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Real-time</div>
+                        <p>Donor Database</p>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-number">Privacy</div>
+                        <p>Verified Medical Needs</p>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="features">
+                <div class="container">
+                    <h2 class="section-title">How LifeLink Works</h2>
+                    <div class="features-grid">
+                        <div class="feature">
+                            <div class="feature-icon">📝</div>
+                            <h3>1. Donor Registration</h3>
+                            <p>Sign up with blood group, location, availability. Join the lifesaving network.</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🔍</div>
+                            <h3>2. Smart Search</h3>
+                            <p>Search donors by blood group, city, and availability status instantly.</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">📞</div>
+                            <h3>3. Direct Contact</h3>
+                            <p>Emergency call or message donors/hospitals directly with secure data.</p>
+                        </div>
+                        <div class="feature">
+                            <div class="feature-icon">🏥</div>
+                            <h3>4. Blood Requests</h3>
+                            <p>Hospitals & patients post urgent requests with quantity & location.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="blood-groups">
+                <div class="container">
+                    <h2>All Blood Groups Covered</h2>
+                    <div class="group-list">
+                        <span class="blood-type">A+</span> <span class="blood-type">A-</span>
+                        <span class="blood-type">B+</span> <span class="blood-type">B-</span>
+                        <span class="blood-type">O+</span> <span class="blood-type">O-</span>
+                        <span class="blood-type">AB+</span> <span class="blood-type">AB-</span>
+                    </div>
+                    <p class="awareness-text">Voluntary donation saves millions. Join our mission to end blood shortage.
+                    </p>
+                </div>
+            </section>
+
+
+            <section class="recent-requests">
+                <div class="container">
+                    <h2>📢 Recent Blood Requests</h2>
+                    <div id="requestPreviewList" class="request-cards">
+
+                    </div>
+                    <div class="view-all">
+                        <a href="blood-request.html" class="btn-small">Post or view all requests →</a>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="main-footer">
+            <div class="container">
+                <p>© 2025 LifeLink — Connecting Donors & Patients | Data Privacy & Security: Information shared only for
+                    verified medical needs.</p>
+                <p>📍 Emergency support: 24/7 helpline (demo) | Donate blood, save lives</p>
+            </div>
+        </footer>
+    </div>
+
+
+    <script src="js/common.js"></script>
+    <script src="js/index.js"></script>
+</body>
+
+</html>
